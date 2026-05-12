@@ -21,7 +21,6 @@ This app generates secure random passwords with symbols and numbers support.
 
 - Python
 - Streamlit
-- Pyperclip
 
 ---
 
@@ -56,7 +55,7 @@ uv venv
 ### 5. Install Dependencies
 
 ```bash
-uv pip install streamlit pyperclip
+uv pip install streamlit
 ```
 
 ---
