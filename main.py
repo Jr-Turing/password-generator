@@ -1,7 +1,7 @@
 import streamlit as st
 import random
 import string
-import pyperclip
+#import pyperclip
 
 
 # password generate karne ka function
@@ -53,12 +53,10 @@ def main():
         )
 
         # password clipboard me copy hoga
-        pyperclip.copy(password)
-
         st.success("Password Generated Successfully")
         st.code(password)
 
-        st.info("Password copied to clipboard ✅")
+        st.info("Copy the password from above 👆")
 
 if __name__ == "__main__":
     main()
